@@ -14759,3 +14759,5 @@ local _v7870_uYBSUJ = "ulYWFd"
     end
 })
 local _v7873_pJUczN = "GF9H7R"
+
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Cat558-uz/CMDS-ADM/refs/heads/main/libray%20cmds%20Adm.lua.txt"))()
